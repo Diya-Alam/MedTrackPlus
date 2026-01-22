@@ -3,7 +3,8 @@
 import 'package:flutter/material.dart';
 import 'package:table_calendar/table_calendar.dart';
 import 'package:intl/intl.dart';
-import 'pill_reminder_screen.dart'; // Import to use data models
+import 'pill_reminder_screen.dart'; 
+import '../models/medication_adherence_log.dart';
 
 // --- Widget to display the dosage trend chart ---
 class DosageTrendChart extends StatelessWidget {

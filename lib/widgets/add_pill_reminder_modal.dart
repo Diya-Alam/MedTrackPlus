@@ -2,7 +2,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import '../screens/pill_reminder_screen.dart'; // Import PillReminder model
+import '../models/pill_reminder.dart'; // Import PillReminder model
 
 // Define a callback function signature for when the form is submitted
 typedef OnPillReminderAdded = void Function(PillReminder item);
